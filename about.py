@@ -105,7 +105,7 @@ class AboutWindow(QWidget):
         webbrowser.open("https://www.linkedin.com/in/nof-safiae/")
 
     def open_github(self):
-        webbrowser.open("https://github.com/nofsafiah-pixel")
+        webbrowser.open("https://github.com/nofsafiah-pixel/Heat_Transfer_ex")
 
     def open_manu(self):
         image_path = Path(__file__).with_name("ManchesterUnited.webp")
